@@ -1,0 +1,17 @@
+.env
+
+artifacts/
+cache-hardhat/
+cache-foundry/
+cache/
+out/
+
+node_modules
+broadcast
+
+coverage/
+coverage.json
+lcov.info
+
+.vscode
+.DS_Store
